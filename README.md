@@ -1,6 +1,6 @@
 # ⚡ TNT Hub 🔥
 
-A fast, modular **Luau** hub built around a sleek **Rayfield** interface (`440x290`) designed for target control, live chat automation, mid-air & world-space shape rendering, custom 3D text drawing, and dynamic admin management.
+A **Luau** hub using **Rayfield** (`440x290`) for target control, chat commands, mid-air & world shapes, 3D text drawing, and admin management.
 
 ## 📋 Quick Copy Script
 
@@ -451,4 +451,14 @@ if ok and Rayfield then
 				if setclipboard then
 					setclipboard("mr.robot391")
 				end
-			en
+			end)
+		end
+	})
+end
+
+print("[TnT] All-spots edition ready.")
+```
+
+---
+
+## 🔥 In-Map Feat
